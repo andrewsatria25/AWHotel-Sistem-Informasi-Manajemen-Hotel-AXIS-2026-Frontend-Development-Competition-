@@ -119,8 +119,9 @@ Pengujian fungsional dilakukan dengan mencoba alur penggunaan aplikasi dari sisi
 ## 8. Tautan Karya
 
 - **Website yang sudah di-deploy:** https://awhotelaxis.netlify.app
-- **Repository source code:** [AWHotel GitHub Repository](MASUKKAN_URL_REPOSITORY_GITHUB)
-- **Video demo:** [Video Demonstrasi AWHotel](MASUKKAN_URL_VIDEO_DEMO)
+- **Repository source code:** https://github.com/andrewsatria25/AWHotel-Sistem-Informasi-Manajemen-
+Hotel-AXIS-2026-Frontend-Development-Competition-.git
+- **Video demo:** https://youtu.be/n2EtKtXAxfQ?is=F1w23Bc0vzzUgs1K
 - **Dokumen ringkasan karya:** AWHotel – Dokumen Ringkasan Karya.pdf
 
 Seluruh tautan karya disediakan untuk memudahkan dewan juri mengakses dan meninjau aplikasi selama proses penilaian.
